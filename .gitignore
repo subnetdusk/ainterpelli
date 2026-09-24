@@ -1,25 +1,47 @@
-# File: .gitignore
+# --- Dati personali e stato locale di interpelli_a041.py ---
+# Configurazione (email, SMTP, provider), segreti su file (Linux), database,
+# cache delle fonti già analizzate, log e report: tutto vive qui dentro e
+# non deve MAI finire in un repository.
+dati_locali/
 
-# File di ambiente
+# Cartelle alternative indicate con --home o INTERPELLI_A041_HOME dentro il repo
+.interpelli_a041/
+
+# Segreti e configurazioni personali, ovunque si trovino
 .env
+.env.*
+!.env.example
+secrets.json
+*.secrets.json
 
-# File di logging e report
+# Database, log, report, messaggi email salvati
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.db
 *.log
-*.pdf
+*.eml
+report/
+reports/
 
-# Cache di Python
+# Cache: documenti scaricati, screenshot, rendering PDF, cache Python e browser
+downloads/
+cache/
+.cache/
+*.pdf
+*.png.tmp
 __pycache__/
 *.pyc
+.pytest_cache/
+ms-playwright/
 
-# Cartelle di virtual environment
+# Ambienti virtuali
 venv/
 .venv/
 
 # File temporanei o di sistema
 .DS_Store
-
-# Cartella dei download temporanei
-downloads/
-
-# Database SQLite
-*.sqlite
+Thumbs.db
+*.lock
+*.tmp

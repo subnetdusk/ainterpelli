@@ -1,0 +1,9 @@
+python-dotenv
+beautifulsoup4
+rich
+reportlab
+aiohttp
+pypdf
+# Portachiavi di sistema per la chiave API (Windows: Credential Manager con DPAPI).
+# L'import in credentials.py e' opzionale: se manca, restano gli altri metodi.
+keyring

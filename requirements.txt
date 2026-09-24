@@ -1,7 +1,11 @@
-google-generativeai
-python-dotenv
-requests
-beautifulsoup4
-rich
-reportlab
-aiohttp
+# Dipendenze di interpelli_a041.py (Python 3.10 o successivo).
+# Dopo l'installazione serve anche il browser di Playwright:
+#   python -m playwright install chromium
+aiohttp>=3.9
+beautifulsoup4>=4.12
+playwright>=1.45
+pypdf>=4.0
+pypdfium2>=4.25
+keyring>=24.0
+# Fusi orari (Europe/Rome) su Windows, dove il sistema non li fornisce a zoneinfo.
+tzdata; sys_platform == "win32"
